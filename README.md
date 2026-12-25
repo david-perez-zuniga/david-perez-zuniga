@@ -44,7 +44,7 @@
 
 ## 🛠️ Proyectos actuales
 
-- 🛒 **[Iron Gear](https://github.com/david-perez-zuniga/Iron-Gear)** - Plataforma e-commerce completa con arquitectura limpia, flujos transaccionales y seguridad JWT. (FastAPI, PostgreSQL, React).
+- 🛒 **[Iron Gear](https://github.com/david-perez-zuniga/Iron-Gear)** - Plataforma e-commerce completa con arquitectura limpia, flujos transaccionales y seguridad JWT. (FastAPI, PostgreSQL, React)
 - 📇 **[Portafolio Personal](https://github.com/david-perez-zuniga/Davids-Folio)** - Portafolio personal.
 - 🎮 **[CodeEnglish](https://github.com/david-perez-zuniga/CodeEnglish)** - Sitio web diseñado para el estudio y práctica del idioma inglés.
 - 🏁 **[OnTheWayToTheGoal](https://github.com/david-perez-zuniga/On-the-way-to-the-goal)** - Plataforma donde puedes ponerte una meta, visualizarla y lograrla.
